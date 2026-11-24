@@ -1,0 +1,21 @@
+# Game files (copyrighted): the original binary and the decrypted game folder
+/bin/
+/game/
+
+# Generated from the binary by recomp.py
+/genchomp/
+
+# Local test, analysis and WSL/qemu bring-up scripts (machine-specific, not part of the port)
+/linux/
+/tools/*
+!/tools/armdec.py
+!/tools/analyze.py
+!/tools/recomp.py
+!/tools/decrypt.py
+
+# Build output, analysis databases, caches, logs
+/build/
+/ida/
+__pycache__/
+*.pyc
+*.log
